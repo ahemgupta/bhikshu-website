@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhikshu Dhoop Sticks</title>
+<meta name="description" content="Bhikshu Dhoop Sticks by Secretkeys Pvt. Ltd. Browse our fragrances and place an order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+:root{
+  --ash:#E8E9E6; --resin:#2B1B14; --ember:#B8431F; --marigold:#E3A82B; --sage:#6F7F6E; --paper:#F7F7F5;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',sans-serif;background:var(--ash);color:var(--resin);line-height:1.65;font-size:1.05rem}
+h1,h2,h3,.brand{font-family:'Marcellus',serif;font-weight:400;letter-spacing:.01em}
+a{color:var(--ember)}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:3px}
+
+/* nav */
+.site-nav{background:var(--resin)}
+.site-nav .brand{color:var(--paper);font-size:1.35rem;text-decoration:none}
+.site-nav .nav-link{color:#e9dfd6}
+.site-nav .nav-link:hover{color:var(--marigold)}
+.navbar-toggler{border-color:#8a766b}
+.navbar-toggler-icon{filter:invert(1)}
+
+/* hero */
+.hero{background:var(--resin);color:var(--paper);overflow:hidden}
+.hero .row{min-height:78vh}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;max-width:14ch}
+.hero p{max-width:46ch;color:#e3d6cb}
+.btn-ember{background:var(--marigold);color:var(--resin);font-weight:600;border:0;padding:.8rem 1.6rem;border-radius:2px}
+.btn-ember:hover{background:#f0b93f;color:var(--resin)}
+.btn-line{border:1px solid #8a766b;color:var(--paper);padding:.8rem 1.6rem;border-radius:2px}
+.btn-line:hover{border-color:var(--marigold);color:var(--marigold)}
+.stick-wrap{display:flex;justify-content:center;align-items:flex-end;height:100%;min-height:380px}
+.smoke path{fill:none;stroke:#d9cfc6;stroke-linecap:round;stroke-width:3;opacity:0;
+  stroke-dasharray:260;stroke-dashoffset:260;animation:rise 7s ease-out infinite}
+.smoke path:nth-child(2){animation-delay:1.8s;stroke-width:2}
+.smoke path:nth-child(3){animation-delay:3.6s;stroke-width:2.5}
+@keyframes rise{
+  0%{stroke-dashoffset:260;opacity:0;transform:translateY(0)}
+  20%{opacity:.6}
+  100%{stroke-dashoffset:0;opacity:0;transform:translateY(-30px)}
+}
+.glow{animation:glow 2.4s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.75}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.smoke path{animation:none;opacity:.35;stroke-dashoffset:0}.glow{animation:none}}
+
+/* sections */
+section{padding:5rem 0}
+.section-title{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem}
+.lede{max-width:60ch}
+.values{border-left:3px solid var(--marigold);padding-left:1.2rem}
+.values p{margin-bottom:.8rem}
+
+/* products */
+.product{background:var(--paper);height:100%;display:flex;flex-direction:column;border-radius:2px}
+.swatch{height:150px;display:flex;align-items:flex-end;justify-content:center}
+.swatch svg{height:130px}
+.photo{width:100%;height:240px;object-fit:cover;display:block}
+.product .body{padding:1.3rem;display:flex;flex-direction:column;flex:1}
+.product h3{font-size:1.4rem;margin-bottom:.3rem}
+.product p{font-size:.98rem;flex:1}
+.enquire{align-self:flex-start;font-weight:600;text-decoration:none;border-bottom:2px solid var(--marigold);color:var(--resin);background:none;border-top:0;border-left:0;border-right:0;padding:0 0 2px}
+.enquire:hover{color:var(--ember)}
+
+/* contact */
+.contact{background:var(--resin);color:var(--paper)}
+.contact label{font-weight:500;margin-bottom:.3rem}
+.contact .form-control,.contact .form-select{border-radius:2px;padding:.7rem .9rem}
+.contact a{color:var(--marigold)}
+.note{font-size:.92rem;color:#cdbfb3}
+footer{background:#1d120d;color:#b9aa9d;padding:1.5rem 0;font-size:.92rem}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-md site-nav">
+  <div class="container">
+    <a class="brand" href="#top">Bhikshu Dhoop Sticks</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="menu">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#products">Fragrances</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-7 py-5">
+        <h1>Dhoop that fills the room slowly.</h1>
+        <p class="mt-3 mb-4">Bhikshu Dhoop Sticks are made for daily prayer, quiet evenings and clear mornings. Pick a fragrance, light one end and let it burn down.</p>
+        <a class="btn btn-ember me-2 mb-2" href="#products">See fragrances</a>
+        <a class="btn btn-line mb-2" href="#contact">Order or enquire</a>
+      </div>
+      <div class="col-md-5">
+        <div class="stick-wrap" aria-hidden="true">
+          <svg viewBox="0 0 200 420" width="200" height="420" role="img" aria-label="Burning dhoop stick with rising smoke">
+            <g class="smoke">
+              <path d="M100 150 C60 120 140 90 100 55 C70 30 120 10 100 -10"/>
+              <path d="M100 150 C140 115 70 85 105 50 C130 25 85 5 105 -15"/>
+              <path d="M100 150 C75 125 125 100 95 70 C80 50 115 30 98 10"/>
+            </g>
+            <rect x="97" y="170" width="6" height="250" fill="#8a5a3c"/>
+            <rect x="95" y="160" width="10" height="20" rx="2" fill="#4a2f22"/>
+            <circle class="glow" cx="100" cy="156" r="6" fill="#E3A82B"/>
+            <circle class="glow" cx="100" cy="156" r="3" fill="#B8431F"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="products">
+  <div class="container">
+    <h2 class="section-title">Our fragrances</h2>
+    <p class="lede mb-5">Each fragrance is sold as a pack of dhoop sticks. Tap Enquire and the order form below opens with that fragrance already chosen.</p>
+    <div class="row g-4" id="grid"></div>
+  </div>
+</section>
+
+<section id="about" style="background:var(--paper)">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-md-6">
+        <h2 class="section-title">About Bhikshu</h2>
+        <p class="lede">Bhikshu is a brand from Secretkeys Pvt. Ltd., based in Haridwar. Our dhoop sticks are made from natural ingredients for people who want a calm scent at home, in the shop or at the altar.</p>
+        <p class="lede">Light the tip of a stick until it glows red, then place it in a holder on a fireproof surface.</p>
+      </div>
+      <div class="col-md-6">
+        <div class="values">
+          <p><strong>Charcoal-free.</strong> Our dhoop sticks contain no charcoal.</p>
+          <p><strong>Natural ingredients.</strong> Made without harmful chemicals.</p>
+          <p><strong>Easy ordering.</strong> Message us on WhatsApp and we will confirm your order directly.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-md-5">
+        <h2 class="section-title">Order or enquire</h2>
+        <p>Fill in the form and your message opens in WhatsApp, ready to send to us.</p>
+        <p class="note">Phone: <a href="tel:+918755738208" id="phoneLink">+91 87557 38208</a><br>
+        Email: <a href="mailto:secretkeys.care@gmail.com" id="mailLink">secretkeys.care@gmail.com</a></p>
+      </div>
+      <div class="col-md-7">
+        <form id="orderForm" novalidate>
+          <div class="mb-3">
+            <label for="name">Your name</label>
+            <input class="form-control" id="name" name="name" required autocomplete="name">
+          </div>
+          <div class="mb-3">
+            <label for="fragrance">Fragrance</label>
+            <select class="form-select" id="fragrance" name="fragrance"></select>
+          </div>
+          <div class="mb-3">
+            <label for="message">Message</label>
+            <textarea class="form-control" id="message" name="message" rows="4" placeholder="How many packs, and your city"></textarea>
+          </div>
+          <button class="btn btn-ember" type="submit">Send on WhatsApp</button>
+          <p class="note mt-3" id="status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">Bhikshu Dhoop Sticks, a brand of Secretkeys Pvt. Ltd. Website built as a student project.</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+/* ===== EDIT THESE (owner's details) ===== */
+const WHATSAPP_NUMBER = "918755738208"; // country code + number, no + or spaces
+// Add photos: put image files in an "images" folder and set img, e.g. img:"images/sandalwood.jpg"
+const PRODUCTS = [
+  {name:"Sandalwood", note:"A soft, woody scent for prayer and quiet evenings.", color:"#C9A27A", img:""},
+  {name:"Rose", note:"A light floral fragrance that suits living rooms and bedrooms.", color:"#C98A8F", img:""},
+  {name:"Guggal", note:"A deep, resin-rich scent traditionally used during puja.", color:"#8A6A4F", img:""},
+  {name:"Lavender", note:"A fresh, calm fragrance for study and rest.", color:"#9C93B8", img:""}
+];
+/* =============================================================== */
+
+const grid = document.getElementById("grid");
+const select = document.getElementById("fragrance");
+
+PRODUCTS.forEach(p => {
+  const col = document.createElement("div");
+  col.className = "col-sm-6 col-lg-3";
+  col.innerHTML = `
+    <article class="product">
+      ${p.img
+        ? `<img class="photo" src="${p.img}" alt="${p.name}">`
+        : `<div class="swatch" style="background:${p.color}" aria-hidden="true"><svg viewBox="0 0 40 130"><rect x="18" y="20" width="4" height="110" fill="#2B1B14" opacity=".75"/><rect x="16" y="12" width="8" height="14" rx="2" fill="#2B1B14"/></svg></div>`}
+      <div class="body">
+        <h3>${p.name}</h3>
+        <p>${p.note}</p>
+        <button class="enquire" type="button" data-name="${p.name}">Enquire</button>
+      </div>
+    </article>`;
+  grid.appendChild(col);
+  select.add(new Option(p.name, p.name));
+});
+
+grid.addEventListener("click", e => {
+  const b = e.target.closest(".enquire");
+  if (!b) return;
+  select.value = b.dataset.name;
+  document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+  document.getElementById("name").focus({preventScroll:true});
+});
+
+document.getElementById("orderForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const name = document.getElementById("name").value.trim();
+  const status = document.getElementById("status");
+  if (!name) { status.textContent = "Please enter your name."; document.getElementById("name").focus(); return; }
+  const text = `Hello, I am ${name}. I would like to order Bhikshu Dhoop Sticks (${select.value}). ${document.getElementById("message").value.trim()}`;
+  status.textContent = "Opening WhatsApp...";
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+});
+</script>
+</body>
+</html>
